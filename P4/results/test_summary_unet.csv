@@ -1,0 +1,10 @@
+,IoU rule (0.20 / 0.02),Confidence only (0.965)
+sent to review,0.147,0.084
+errors caught,0.561,0.683
+urgent -> High Priority,0.462,0.9
+wrong in High Priority,2.0,8.0
+High Priority,139.0,276.0
+Needs Review,100.0,57.0
+Routine,443.0,349.0
+accuracy,0.94,0.94
+errors (of 682),41.0,41.0

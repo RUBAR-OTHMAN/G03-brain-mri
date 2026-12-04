@@ -1,0 +1,683 @@
+path,true,pred,confidence,iou,iou_vs_gt,tier,tier_conf_only
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/100.jpg,meningioma,meningioma,0.957185685634613,0.215625,0.23387096774193547,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/101.jpg,meningioma,meningioma,0.9465488195419312,0.1743119266055046,0.17098445595854922,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/102.jpg,meningioma,meningioma,0.954477846622467,0.16967509025270758,0.14486486486486486,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/103.jpg,meningioma,meningioma,0.9984342455863953,0.33725490196078434,0.43154246100519933,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/120.jpg,meningioma,meningioma,0.9714654684066772,0.22033898305084745,0.20899470899470898,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/121.jpg,meningioma,pituitary,0.39188888669013977,0.041981528127623846,0.03125,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/122.jpg,meningioma,meningioma,0.9977661371231079,0.042114695340501794,0.02734375,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/123.jpg,meningioma,meningioma,0.9994433522224426,0.21151079136690648,0.1951588502269289,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/132.jpg,meningioma,meningioma,0.9996715784072876,0.3632162661737523,0.42071197411003236,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/133.jpg,meningioma,meningioma,0.9999234676361084,0.07045636509207366,0.07036423841059603,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/134.jpg,meningioma,meningioma,0.9999972581863403,0.4650817236255572,0.468944099378882,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/180.jpg,meningioma,meningioma,0.9999996423721313,0.13962765957446807,0.14,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/181.jpg,meningioma,meningioma,0.9999089241027832,0.08133971291866028,0.0787321063394683,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/182.jpg,meningioma,meningioma,0.9991874098777771,0.1105318039624609,0.10344827586206896,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/183.jpg,meningioma,meningioma,0.9970995187759399,0.31475409836065577,0.3288364249578415,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/20.jpg,meningioma,meningioma,0.9399616718292236,0.31393939393939396,0.2774122807017544,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/21.jpg,meningioma,meningioma,0.9999029636383057,0.5450310559006211,0.5672268907563025,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/22.jpg,meningioma,meningioma,0.9998815059661865,0.3446261682242991,0.3448275862068966,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/23.jpg,meningioma,meningioma,0.991095781326294,0.12258606213266163,0.13761467889908258,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/231.jpg,meningioma,pituitary,0.8014231324195862,0.0,0.022753128555176336,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/232.jpg,meningioma,meningioma,0.9997828602790833,0.20817843866171004,0.20533070088845015,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/233.jpg,meningioma,meningioma,0.9998408555984497,0.1448170731707317,0.1404081632653061,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/234.jpg,meningioma,meningioma,0.9998283386230469,0.3084967320261438,0.2980769230769231,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/235.jpg,meningioma,meningioma,0.9995400905609131,0.31689497716894977,0.33033932135728544,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/261.jpg,meningioma,pituitary,0.5057740211486816,0.11434977578475336,0.12673267326732673,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/262.jpg,meningioma,pituitary,0.838873028755188,0.08781362007168458,0.08022922636103152,Routine,Needs Review
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/263.jpg,meningioma,meningioma,0.9808757305145264,0.19078947368421054,0.1708253358925144,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/264.jpg,meningioma,meningioma,0.8520984649658203,0.0976,0.09620253164556962,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/265.jpg,meningioma,meningioma,0.8431520462036133,0.1791044776119403,0.14833127317676142,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/266.jpg,meningioma,glioma,0.9950077533721924,0.4569343065693431,0.486159169550173,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/267.jpg,meningioma,glioma,0.6612661480903625,0.0622568093385214,0.055619930475086905,Routine,Needs Review
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/268.jpg,meningioma,glioma,0.9696902632713318,0.22589928057553957,0.2697594501718213,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/286.jpg,meningioma,meningioma,0.9998531341552734,0.44554455445544555,0.4476987447698745,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/287.jpg,meningioma,meningioma,0.9999833106994629,0.5201465201465202,0.48086734693877553,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/288.jpg,meningioma,meningioma,0.9989731311798096,0.30440097799511,0.28865979381443296,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/289.jpg,meningioma,meningioma,0.9999206066131592,0.11463046757164404,0.08013355592654424,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/320.jpg,meningioma,meningioma,0.998917818069458,0.1786833855799373,0.1506849315068493,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/321.jpg,meningioma,meningioma,0.9997949004173279,0.6552567237163814,0.5305676855895196,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/322.jpg,meningioma,meningioma,0.6547632217407227,0.21908602150537634,0.24847560975609756,Routine,Needs Review
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/323.jpg,meningioma,pituitary,0.5595254898071289,0.0192,0.011217948717948718,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/324.jpg,meningioma,meningioma,0.8567302227020264,0.13490725126475547,0.19851116625310175,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/325.jpg,meningioma,meningioma,0.8267379999160767,0.5198019801980198,0.5319693094629157,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/341.jpg,meningioma,meningioma,0.9973865151405334,0.22304283604135894,0.1806930693069307,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/342.jpg,meningioma,meningioma,0.98237544298172,0.0440771349862259,0.02810077519379845,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/343.jpg,meningioma,meningioma,0.981727123260498,0.06311111111111112,0.06085376930063579,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/344.jpg,meningioma,meningioma,0.9541075229644775,0.2140641158221303,0.20714285714285716,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/357.jpg,meningioma,meningioma,0.9993166923522949,0.26433915211970077,0.24242424242424243,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/358.jpg,meningioma,meningioma,0.9998527765274048,0.23401162790697674,0.21483771251931993,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/359.jpg,meningioma,meningioma,0.9999982118606567,0.12316384180790961,0.10979929161747344,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/360.jpg,meningioma,meningioma,0.9999021291732788,0.09869848156182212,0.09529025191675794,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/361.jpg,meningioma,meningioma,0.9999998807907104,0.5045632333767927,0.45132743362831856,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/408.jpg,meningioma,meningioma,0.9999978542327881,0.6973865199449794,0.7131367292225201,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/409.jpg,meningioma,meningioma,0.9887575507164001,0.11585365853658537,0.11507128309572301,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/410.jpg,meningioma,meningioma,0.9978044629096985,0.011764705882352941,0.009950248756218905,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/411.jpg,meningioma,meningioma,0.9980229139328003,0.0328879753340185,0.017543859649122806,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/412.jpg,meningioma,meningioma,0.9999984502792358,0.5696551724137932,0.546831955922865,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/413.jpg,meningioma,meningioma,0.999656081199646,0.4114583333333333,0.3944020356234097,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/42.jpg,meningioma,meningioma,0.7376381754875183,0.11748633879781421,0.1070154577883472,Routine,Needs Review
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/43.jpg,meningioma,pituitary,0.7292229533195496,0.17220902612826602,0.18038740920096852,Routine,Needs Review
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/44.jpg,meningioma,glioma,0.9716549515724182,0.023876404494382022,0.01610305958132045,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/459.jpg,meningioma,meningioma,0.9999961853027344,0.3310344827586207,0.3449074074074074,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/460.jpg,meningioma,meningioma,0.9999992847442627,0.3647469458987784,0.3572679509632224,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/465.jpg,meningioma,meningioma,0.9999983310699463,0.5410872313527181,0.5379061371841155,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/466.jpg,meningioma,meningioma,0.9991777539253235,0.07868020304568528,0.07692307692307693,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/467.jpg,meningioma,meningioma,0.9975653886795044,0.11439688715953307,0.10483210483210484,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/468.jpg,meningioma,meningioma,0.9994993209838867,0.3323170731707317,0.33540372670807456,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/469.jpg,meningioma,meningioma,0.9999866485595703,0.3246592317224288,0.28754813863928114,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/470.jpg,meningioma,meningioma,0.9968414306640625,0.26548672566371684,0.2669683257918552,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/501.jpg,meningioma,meningioma,0.8686213493347168,0.1865671641791045,0.19074074074074074,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/502.jpg,meningioma,pituitary,0.6983141303062439,0.09467455621301775,0.06996381182147166,Routine,Needs Review
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/503.jpg,meningioma,meningioma,0.5015918016433716,0.06431852986217458,0.061764705882352944,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/504.jpg,meningioma,meningioma,0.8878695368766785,0.016453382084095063,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/520.jpg,meningioma,meningioma,0.9997037053108215,0.2658959537572254,0.2625482625482625,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/521.jpg,meningioma,meningioma,0.9976268410682678,0.15126050420168066,0.12906976744186047,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/522.jpg,meningioma,meningioma,0.9994538426399231,0.2490842490842491,0.21372031662269128,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/556.jpg,meningioma,meningioma,0.8887863159179688,0.3860887096774194,0.38620689655172413,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/557.jpg,meningioma,pituitary,0.8186055421829224,0.0,0.03761755485893417,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/558.jpg,meningioma,meningioma,0.8139603137969971,0.44212962962962965,0.5187319884726225,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/559.jpg,meningioma,meningioma,0.8843607306480408,0.3067484662576687,0.46296296296296297,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/580.jpg,meningioma,meningioma,0.9736084938049316,0.16110304789550073,0.17251461988304093,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/581.jpg,meningioma,meningioma,0.9994356036186218,0.45841584158415843,0.48115079365079366,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/582.jpg,meningioma,meningioma,0.9989942908287048,0.2622478386167147,0.15009041591320071,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/583.jpg,meningioma,meningioma,0.9837844371795654,0.18160919540229886,0.16648291069459759,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/593.jpg,meningioma,meningioma,0.9998923540115356,0.4117647058823529,0.42488262910798125,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/594.jpg,meningioma,meningioma,0.9996358156204224,0.465531914893617,0.483695652173913,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/595.jpg,meningioma,meningioma,0.9998015761375427,0.38077285579641845,0.3928923988153998,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/597.jpg,meningioma,meningioma,0.913724422454834,0.13709677419354838,0.18461538461538463,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/598.jpg,meningioma,meningioma,0.9975626468658447,0.3522727272727273,0.32978723404255317,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/60.jpg,meningioma,meningioma,0.999994158744812,0.3396004700352526,0.3374233128834356,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/61.jpg,meningioma,meningioma,0.9993721842765808,0.07021063189568706,0.0772626931567329,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/668.jpg,meningioma,meningioma,0.9999992847442627,0.42935528120713307,0.4553314121037464,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/669.jpg,meningioma,meningioma,0.9992265701293945,0.08505997818974918,0.09112709832134293,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/670.jpg,meningioma,meningioma,0.9986120462417603,0.13068731848983542,0.13199577613516367,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/671.jpg,meningioma,meningioma,0.9996334314346313,0.2980866062437059,0.28662420382165604,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/672.jpg,meningioma,meningioma,0.9999985694885254,0.09151193633952255,0.08682634730538923,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1-766_jpeg/images/1/99.jpg,meningioma,pituitary,0.8950972557067871,0.0,0.0,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1545.jpg,pituitary,pituitary,0.9895215034484863,0.0,0.0,Needs Review,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1546.jpg,pituitary,pituitary,0.9987081289291382,0.07254361799816346,0.05024630541871921,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1547.jpg,pituitary,pituitary,0.9998511075973511,0.12721893491124261,0.0832579185520362,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1548.jpg,pituitary,pituitary,0.9998250603675842,0.09608540925266904,0.06724303554274735,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1549.jpg,pituitary,pituitary,0.9999995231628418,0.043523316062176166,0.01853997682502897,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1550.jpg,pituitary,pituitary,0.9998452663421631,0.014141414141414142,0.012376237623762377,Needs Review,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1551.jpg,pituitary,pituitary,0.9997203946113586,0.2074159907300116,0.22330097087378642,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1568.jpg,pituitary,pituitary,0.9996408224105835,0.22519083969465647,0.2074688796680498,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1569.jpg,pituitary,pituitary,0.999970555305481,0.27091633466135456,0.21370967741935484,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1570.jpg,pituitary,notumor,0.5834190845489502,,,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1571.jpg,pituitary,pituitary,0.983565628528595,0.09381237524950099,0.04960835509138381,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1572.jpg,pituitary,pituitary,0.9938581585884094,0.08333333333333333,0.0,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1665.jpg,pituitary,glioma,0.9897066354751587,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1666.jpg,pituitary,pituitary,0.9752605557441711,0.016835016835016835,0.015527950310559006,Needs Review,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1667.jpg,pituitary,pituitary,0.9871505498886108,0.37104072398190047,0.29739776951672864,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1668.jpg,pituitary,pituitary,0.80367112159729,0.2595936794582393,0.2070393374741201,Routine,Needs Review
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1669.jpg,pituitary,glioma,0.7135240435600281,0.0,0.0,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1670.jpg,pituitary,notumor,0.6918729543685913,,,Routine,Needs Review
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1671.jpg,pituitary,notumor,0.9715999960899353,,,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1734.jpg,pituitary,pituitary,0.9999055862426758,0.04288702928870293,0.016209476309226933,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1735.jpg,pituitary,pituitary,0.9999756813049316,0.058435438265786996,0.03186022610483042,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1736.jpg,pituitary,pituitary,0.9977935552597046,0.0,0.002277904328018223,Needs Review,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1737.jpg,pituitary,pituitary,0.9916553497314453,0.003587443946188341,0.0,Needs Review,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1738.jpg,pituitary,pituitary,0.9999810457229614,0.07239819004524888,0.07053469852104664,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1739.jpg,pituitary,pituitary,0.9999785423278809,0.07556675062972293,0.059154929577464786,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1740.jpg,pituitary,pituitary,0.9978944659233093,0.12297734627831715,0.11178861788617886,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1761.jpg,pituitary,pituitary,0.9978734254837036,0.10256410256410256,0.12547528517110265,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1762.jpg,pituitary,pituitary,0.9999963045120239,0.20130932896890344,0.1362126245847176,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1763.jpg,pituitary,pituitary,0.9998273253440857,0.3900990099009901,0.23625254582484725,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1764.jpg,pituitary,pituitary,0.9995571970939636,0.02,0.009501187648456057,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/3/1765.jpg,pituitary,pituitary,0.9999743700027466,0.0,0.0,Needs Review,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/1921.jpg,glioma,glioma,0.9597143530845642,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/1922.jpg,glioma,glioma,0.9572476148605347,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/1923.jpg,glioma,glioma,0.9999709129333496,0.3026070763500931,0.04753265602322206,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/1924.jpg,glioma,glioma,0.9999860525131226,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/1925.jpg,glioma,glioma,0.99985671043396,0.0,0.09149972929074174,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/1926.jpg,glioma,glioma,0.9999966621398926,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/1927.jpg,glioma,glioma,0.9996483325958252,0.5194805194805194,0.0,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/1928.jpg,glioma,glioma,0.9899869561195374,0.0,0.005940594059405941,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/1929.jpg,glioma,glioma,0.9984387755393982,0.48444976076555024,0.5005636978579482,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/1930.jpg,glioma,glioma,0.9999451637268066,0.34610917537746805,0.12598425196850394,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/1931.jpg,glioma,glioma,0.9997137188911438,0.5426287744227354,0.2354104846686449,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/1932.jpg,glioma,glioma,0.9999474287033081,0.36549019607843136,0.142721217887726,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/1933.jpg,glioma,glioma,0.9998897314071655,0.1766848816029144,0.12686567164179105,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/1934.jpg,glioma,glioma,0.9999821186065674,0.19670846394984326,0.16268980477223427,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/1935.jpg,glioma,glioma,0.9997647404670715,0.5003652300949598,0.0,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/1936.jpg,glioma,glioma,0.9996439218521118,0.4886569872958258,0.05875737981445038,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2038.jpg,glioma,glioma,0.9990091323852539,0.18091168091168092,0.17348377997179126,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2039.jpg,glioma,glioma,0.9999966621398926,0.34239444765760557,0.3821656050955414,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2040.jpg,glioma,glioma,0.9999996423721313,0.1263681592039801,0.14119513484928609,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2041.jpg,glioma,glioma,0.999998927116394,0.3466728711028385,0.35219807983830215,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2042.jpg,glioma,glioma,0.9999948740005493,0.019270474879559532,0.02359472588480222,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2043.jpg,glioma,glioma,0.9999868869781494,0.035650623885918005,0.21428571428571427,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2044.jpg,glioma,glioma,0.7468596696853638,0.25,0.0,Routine,Needs Review
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2058.jpg,glioma,glioma,0.997860848903656,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2059.jpg,glioma,glioma,0.970267653465271,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2060.jpg,glioma,notumor,0.659018874168396,,,Routine,Needs Review
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2065.jpg,glioma,glioma,0.9119718670845032,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2066.jpg,glioma,glioma,0.9658545255661011,0.3526048284625159,0.41824644549763035,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2067.jpg,glioma,glioma,0.9999855756759644,0.4776959722823733,0.4044213263979194,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2068.jpg,glioma,glioma,0.9999963045120239,0.18801996672212978,0.2177121771217712,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2069.jpg,glioma,glioma,0.9999918937683105,0.33762597984322507,0.2843426883308715,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2070.jpg,glioma,glioma,1.0,0.49790544584081387,0.4237165582067968,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2071.jpg,glioma,glioma,0.999967098236084,0.25656565656565655,0.22082283795130142,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2072.jpg,glioma,glioma,0.9999985694885254,0.09320388349514563,0.07687296416938111,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2073.jpg,glioma,glioma,0.9481827616691589,0.02406417112299465,0.0,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2074.jpg,glioma,glioma,0.9949920773506165,0.27132900745013216,0.16229895399842537,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2075.jpg,glioma,glioma,0.9999337196350098,0.3214222222222222,0.3195353403141361,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2076.jpg,glioma,glioma,0.9982596039772034,0.41574735020549425,0.3289422704378148,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2077.jpg,glioma,pituitary,0.7195912599563599,0.0,0.004991680532445923,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2078.jpg,glioma,glioma,0.9996260404586792,0.12,0.0,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2079.jpg,glioma,glioma,0.99992835521698,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2087.jpg,glioma,glioma,0.9996850490570068,0.09450171821305842,0.1833887043189369,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2088.jpg,glioma,glioma,0.9947984218597412,0.27634194831013914,0.16786570743405277,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2089.jpg,glioma,glioma,0.9760081171989441,0.030346820809248554,0.012386248736097068,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2090.jpg,glioma,glioma,0.655702531337738,0.0,0.045989698307579104,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2091.jpg,glioma,glioma,0.9983657002449036,0.17042236177810616,0.11549970077797726,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2092.jpg,glioma,glioma,0.999998927116394,0.48150470219435737,0.032122169562927856,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2128.jpg,glioma,glioma,0.9998264908790588,0.6386430678466076,0.5675324675324676,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2129.jpg,glioma,glioma,0.9999979734420776,0.4182590233545648,0.387248322147651,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2130.jpg,glioma,glioma,0.9998520612716675,0.4806843267108168,0.4627263045793397,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2131.jpg,glioma,glioma,0.9993295669555664,0.19096774193548388,0.21764705882352942,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2132.jpg,glioma,glioma,0.9996533393859863,0.11171032357473036,0.05107604017216643,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2133.jpg,glioma,glioma,0.5771650671958923,0.10828025477707007,0.04796599878567092,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2216.jpg,glioma,notumor,0.980438232421875,,,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2217.jpg,glioma,glioma,0.99998939037323,0.0,0.30185295875672447,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2218.jpg,glioma,glioma,0.999985933303833,0.0,0.003417634996582365,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2219.jpg,glioma,notumor,0.9821909666061401,,,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2220.jpg,glioma,glioma,0.999591052532196,0.0,0.012315270935960592,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2221.jpg,glioma,glioma,0.9986899495124817,0.0,0.16053748231966053,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2222.jpg,glioma,glioma,0.9998729228973389,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2223.jpg,glioma,glioma,0.9984387755393982,0.0,0.043226553454264766,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2224.jpg,glioma,glioma,0.9997418522834778,0.38150903294367694,0.3725728155339806,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2225.jpg,glioma,glioma,0.9999963045120239,0.3910482921083628,0.25364836692147325,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2226.jpg,glioma,glioma,0.9998914003372192,0.5109070034443168,0.42665615141955837,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2227.jpg,glioma,glioma,0.9906208515167236,0.13287671232876713,0.10070493454179255,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2228.jpg,glioma,glioma,0.9984642267227173,0.4978038067349927,0.4940079893475366,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2229.jpg,glioma,glioma,0.9999855756759644,0.0,0.009868421052631578,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2279.jpg,glioma,glioma,0.9995235204696655,0.2222222222222222,0.16183035714285715,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2280.jpg,glioma,glioma,0.9998393058776855,0.5812574139976275,0.5218855218855218,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2281.jpg,glioma,glioma,0.9999772310256958,0.3588588588588589,0.4023529411764706,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2282.jpg,glioma,glioma,0.9999699592590332,0.5674074074074074,0.25538020086083213,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2283.jpg,glioma,glioma,0.9999693632125854,0.44931062449310627,0.2805358550039401,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2284.jpg,glioma,glioma,0.999996542930603,0.4305343511450382,0.160075329566855,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_1533-2298_jpeg/images/2/2285.jpg,glioma,glioma,0.9999520778656006,0.1351431100619652,0.10904811715481172,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2349.jpg,glioma,glioma,0.9968495965003967,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2463.jpg,glioma,glioma,0.9999765157699585,0.0768566493955095,0.0,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2464.jpg,glioma,glioma,0.999962329864502,0.26911850554582606,0.21906116642958748,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2465.jpg,glioma,glioma,0.9996732473373413,0.406608226567768,0.22164614387556708,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2466.jpg,glioma,glioma,1.0,0.45048056832427913,0.24632352941176472,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2467.jpg,glioma,glioma,0.9999165534973145,0.4472589792060491,0.20123318385650224,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2468.jpg,glioma,glioma,0.999764621257782,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2469.jpg,glioma,glioma,0.9266296029090881,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2470.jpg,glioma,glioma,0.9983355402946472,0.20629750271444083,0.0499001996007984,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2471.jpg,glioma,glioma,0.9941290616989136,0.03715670436187399,0.0,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2472.jpg,glioma,glioma,0.9971477389335632,0.3303437967115097,0.23060796645702306,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2473.jpg,glioma,glioma,0.9997783303260803,0.1912081984897519,0.0906014058838844,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2474.jpg,glioma,glioma,0.9999816417694092,0.022756005056890013,0.017241379310344827,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2475.jpg,glioma,glioma,0.9782620668411255,0.19609967497291442,0.16987951807228915,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2496.jpg,glioma,glioma,0.980471134185791,0.330188679245283,0.0,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2497.jpg,glioma,glioma,0.9999880790710449,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2498.jpg,glioma,glioma,0.999947190284729,0.3655913978494624,0.13765182186234817,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2573.jpg,glioma,glioma,0.9977142810821533,0.3087818696883853,0.2526439482961222,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2574.jpg,glioma,glioma,0.9999628067016602,0.09940652818991098,0.007867820613690008,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2575.jpg,glioma,glioma,0.9970625042915344,0.0,0.005025125628140704,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2576.jpg,glioma,glioma,0.9998169541358948,0.41152815013404825,0.36115107913669064,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2577.jpg,glioma,glioma,0.999997615814209,0.19052044609665428,0.1546003016591252,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2578.jpg,glioma,glioma,0.9989294409751892,0.45054945054945056,0.3469879518072289,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2586.jpg,glioma,glioma,0.9999773502349854,0.09004474272930649,0.10924932975871314,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2587.jpg,glioma,glioma,0.9999058246612549,0.11858407079646018,0.15906886517943744,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2588.jpg,glioma,glioma,0.9999892711639404,0.045216251638269984,0.021328458257160267,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2595.jpg,glioma,glioma,0.9999998807907104,0.42469753858990406,0.0,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2596.jpg,glioma,glioma,1.0,0.24776386404293382,0.0,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2597.jpg,glioma,glioma,0.9999103546142578,0.5258141382049245,0.5627208480565371,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2598.jpg,glioma,glioma,0.9999994039535522,0.49781420765027323,0.15458358298382266,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2599.jpg,glioma,glioma,0.9999138116836548,0.252715837621498,0.09687034277198212,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2600.jpg,glioma,glioma,0.9999369382858276,0.17689644318539502,0.17046750285062715,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2601.jpg,glioma,glioma,1.0,0.3084855627578079,0.26855832616795644,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2602.jpg,glioma,glioma,0.9999998807907104,0.25862785862785864,0.30179241350562735,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2603.jpg,glioma,glioma,0.9999998807907104,0.17032085561497326,0.1528,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2604.jpg,glioma,glioma,0.9999903440475464,0.004511894995898278,0.005978260869565218,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2605.jpg,glioma,glioma,0.9999969005584717,0.3717627401837928,0.21004869411243912,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2606.jpg,glioma,glioma,0.9999990463256836,0.2183551318998005,0.16591752980261873,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2607.jpg,glioma,glioma,0.9999263286590576,0.28353585894686684,0.23426573426573427,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2608.jpg,glioma,glioma,0.9999353885650635,0.0,0.06612685560053981,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2609.jpg,glioma,glioma,0.983039915561676,0.0,0.06524466750313676,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2610.jpg,glioma,glioma,0.9994713664054871,0.48674242424242425,0.29894179894179895,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2611.jpg,glioma,glioma,0.998242974281311,0.0,0.01634320735444331,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2617.jpg,glioma,glioma,0.9881429076194763,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2618.jpg,glioma,glioma,0.9268438816070557,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2619.jpg,glioma,glioma,0.9999598264694214,0.0,0.010197144799456152,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2620.jpg,glioma,glioma,0.8029665946960449,0.03054448871181939,0.055852644087938205,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2621.jpg,glioma,glioma,0.8315911889076233,0.23342541436464087,0.14304993252361672,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2622.jpg,glioma,glioma,0.9997479319572449,0.05650616792678074,0.07130312609764665,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2623.jpg,glioma,glioma,0.9999287128448486,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2664.jpg,glioma,glioma,0.9999589920043945,0.3003412969283277,0.0,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2665.jpg,glioma,glioma,0.9996349811553955,0.1266233766233766,0.17685235262303947,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2666.jpg,glioma,glioma,0.9999806880950928,0.3615257048092869,0.2516835016835017,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2667.jpg,glioma,glioma,0.9994309544563293,0.25928822839264765,0.5037669512807634,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2668.jpg,glioma,glioma,0.9902231693267822,0.3623118018455561,0.5698856416772554,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2669.jpg,glioma,glioma,0.9999039173126221,0.17388429752066115,0.30657748049052397,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2670.jpg,glioma,glioma,0.999974250793457,0.24225774225774227,0.28830697433238267,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2671.jpg,glioma,glioma,0.999998927116394,0.34328358208955223,0.48717948717948717,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2672.jpg,glioma,glioma,0.9999991655349731,0.3853596970971813,0.4116222760290557,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2673.jpg,glioma,glioma,0.9999992847442627,0.43685503685503685,0.41981323589118963,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2674.jpg,glioma,glioma,0.9997561573982239,0.25705329153605017,0.20621181262729124,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2738.jpg,glioma,glioma,0.9999947547912598,0.31156636790439607,0.4781981981981982,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2739.jpg,glioma,glioma,0.9971343278884888,0.38411819021237303,0.2517482517482518,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2740.jpg,glioma,glioma,0.9994646906852722,0.6630265210608425,0.2612064194798008,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2741.jpg,glioma,glioma,0.9982307553291321,0.5607755406413124,0.43824908806670143,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2742.jpg,glioma,glioma,0.9989669322967529,0.4249471458773784,0.5125303152789006,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2800.jpg,glioma,glioma,0.9999490976333618,0.10897435897435898,0.0030959752321981426,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2801.jpg,glioma,glioma,0.9997761845588684,0.2508982035928144,0.2661235573659199,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2802.jpg,glioma,glioma,0.9993649125099182,0.3648269410664172,0.23365300784655624,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2803.jpg,glioma,glioma,0.9999996423721313,0.3943577430972389,0.43408951563458004,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2804.jpg,glioma,glioma,0.9947592616081238,0.07678571428571429,0.0,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2805.jpg,glioma,glioma,0.999819815158844,0.04880382775119617,0.05443886097152429,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2806.jpg,glioma,glioma,0.999995231628418,0.2861356932153392,0.27180310326377743,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2807.jpg,glioma,glioma,1.0,0.2869158878504673,0.35446313065976714,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2808.jpg,glioma,glioma,0.9999858140945435,0.1796577946768061,0.18452380952380953,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2885.jpg,glioma,glioma,1.0,0.3964386129334583,0.11768082663605052,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2886.jpg,glioma,glioma,0.9999995231628418,0.49927501208313196,0.2503617945007236,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2887.jpg,glioma,glioma,0.9999767541885376,0.27335640138408307,0.06204906204906205,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2888.jpg,glioma,glioma,0.9998993873596191,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2889.jpg,glioma,glioma,0.9956626296043396,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2890.jpg,glioma,glioma,0.7307549118995667,0.0,0.0,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2948.jpg,glioma,glioma,0.9984111785888672,0.027793533749290982,0.003612281757977122,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2949.jpg,glioma,glioma,0.9932992458343506,0.02920395666509656,0.03057199211045365,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2950.jpg,glioma,glioma,0.9999905824661255,0.22707248698438126,0.235,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2951.jpg,glioma,glioma,0.9999974966049194,0.5023207839092315,0.49758194519075766,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2952.jpg,glioma,glioma,0.9999939203262329,0.37378277153558054,0.3931203931203931,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2953.jpg,glioma,glioma,0.9996472597122192,0.4980694980694981,0.37005163511187605,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2954.jpg,glioma,glioma,0.9999864101409912,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2970.jpg,glioma,glioma,0.7567163705825806,0.05,0.0,Routine,Needs Review
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2971.jpg,glioma,glioma,0.9958589673042297,0.06166219839142091,0.05505685218432076,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2972.jpg,glioma,glioma,0.9991482496261597,0.30352112676056336,0.1331923890063425,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2973.jpg,glioma,glioma,0.6558791399002075,0.13872135102533173,0.16242937853107345,Routine,Needs Review
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2974.jpg,glioma,glioma,0.9991499185562134,0.036036036036036036,0.013544018058690745,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2983.jpg,glioma,glioma,0.9999997615814209,0.12846118928733546,0.164802825191289,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2984.jpg,glioma,glioma,0.9999998807907104,0.3637853338795576,0.2654166666666667,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2985.jpg,glioma,glioma,0.9999996423721313,0.3694164989939638,0.3989547038327526,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2986.jpg,glioma,notumor,0.9968516230583191,,,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2987.jpg,glioma,glioma,0.9998904466629028,0.3710041976105909,0.41621029572836804,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2988.jpg,glioma,glioma,0.9999898672103882,0.17361702127659576,0.16976127320954906,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2989.jpg,glioma,glioma,0.999798595905304,0.1390997830802603,0.1618867924528302,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2990.jpg,glioma,glioma,0.9994426369667053,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2991.jpg,glioma,glioma,0.9999970197677612,0.04067321178120617,0.023529411764705882,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2992.jpg,glioma,glioma,0.999981164932251,0.008989952406134321,0.006767515923566879,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2993.jpg,glioma,glioma,0.9993471503257751,0.33857677902621724,0.0,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2994.jpg,glioma,glioma,0.6673557758331299,0.0,0.0,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2995.jpg,glioma,glioma,0.999629020690918,0.15793588741204065,0.12890625,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/2999.jpg,glioma,glioma,0.9989053010940552,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/3000.jpg,glioma,glioma,0.7704322338104248,0.12351190476190477,0.006954102920723227,Routine,Needs Review
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/3001.jpg,glioma,glioma,0.9380279779434204,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/3002.jpg,glioma,glioma,0.9999994039535522,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/3003.jpg,glioma,glioma,0.9974321722984314,0.15563991323210413,0.24394785847299813,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/3004.jpg,glioma,notumor,0.7882695198059082,,,Routine,Needs Review
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/1/3030.jpg,meningioma,meningioma,0.9999969005584717,0.14802631578947367,0.12995391705069123,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/3039.jpg,glioma,glioma,0.9408047199249268,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/3040.jpg,glioma,glioma,0.999997615814209,0.225,0.22458628841607564,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_2299-3064_jpeg/images/2/3041.jpg,glioma,glioma,0.9975045323371887,0.019621749408983452,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1000.jpg,pituitary,pituitary,0.9995878338813782,0.23076923076923078,0.23636363636363636,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1001.jpg,pituitary,pituitary,0.999619722366333,0.20038167938931298,0.12603305785123967,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1002.jpg,pituitary,pituitary,0.9941294193267822,0.2722772277227723,0.26649746192893403,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1006.jpg,pituitary,pituitary,0.9969847798347473,0.25667655786350146,0.16149068322981366,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1007.jpg,pituitary,pituitary,0.9994378685951233,0.10486891385767791,0.058315334773218146,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1008.jpg,pituitary,pituitary,0.9994204044342041,0.3482810164424514,0.3136645962732919,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1009.jpg,pituitary,pituitary,0.941556990146637,0.004366812227074236,0.0,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1018.jpg,pituitary,pituitary,0.9607025980949402,0.33685064935064934,0.5453446191051995,Routine,Needs Review
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1019.jpg,pituitary,pituitary,0.9997912049293518,0.08052230685527748,0.07971864009378664,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1020.jpg,pituitary,pituitary,0.6616156697273254,0.022020725388601035,0.01862464183381089,Routine,Needs Review
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1054.jpg,pituitary,pituitary,0.9999818801879883,0.19213973799126638,0.15510204081632653,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1055.jpg,pituitary,pituitary,0.9999628067016602,0.13054830287206268,0.05536332179930796,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1056.jpg,pituitary,pituitary,0.9999682903289795,0.1235370611183355,0.11369740376007162,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1057.jpg,pituitary,pituitary,0.9998373985290527,0.06310679611650485,0.04466501240694789,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1058.jpg,pituitary,meningioma,0.4918280243873596,0.0,0.0,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1083.jpg,pituitary,pituitary,0.9999969005584717,0.05803571428571429,0.06092436974789916,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1084.jpg,pituitary,pituitary,0.9999974966049194,0.15405046480743692,0.10997067448680352,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1085.jpg,pituitary,pituitary,0.9962157607078552,0.015957446808510637,0.018957345971563982,Needs Review,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1086.jpg,pituitary,pituitary,0.8551952838897705,0.05137614678899083,0.013050570962479609,Routine,Needs Review
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1087.jpg,pituitary,pituitary,0.8760713338851929,0.0,0.0,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1107.jpg,pituitary,pituitary,0.9674125909805298,0.12424242424242424,0.15763546798029557,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1108.jpg,pituitary,pituitary,0.9999902248382568,0.10232558139534884,0.20925925925925926,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1109.jpg,pituitary,pituitary,0.9990634322166443,0.10358565737051793,0.2271604938271605,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1110.jpg,pituitary,pituitary,0.9929710030555725,0.0,0.0,Needs Review,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1111.jpg,pituitary,meningioma,0.5046703219413757,0.26256983240223464,0.36794582392776526,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1134.jpg,pituitary,pituitary,0.999775230884552,0.3032128514056225,0.336,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1135.jpg,pituitary,pituitary,0.999992847442627,0.10196078431372549,0.06263498920086392,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1136.jpg,pituitary,pituitary,0.9998568296432495,0.15587846763540292,0.11988716502115655,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1137.jpg,pituitary,pituitary,0.9998794794082642,0.19393939393939394,0.2278688524590164,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1138.jpg,pituitary,pituitary,0.9952684044837952,0.013140604467805518,0.0022222222222222222,Needs Review,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1139.jpg,pituitary,pituitary,0.9606629610061646,0.10352422907488987,0.025,Routine,Needs Review
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1144.jpg,pituitary,pituitary,0.9999372959136963,0.06842105263157895,0.054770318021201414,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1145.jpg,pituitary,pituitary,0.9912288188934326,0.030744336569579287,0.02671118530884808,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1146.jpg,pituitary,pituitary,0.9667520523071289,0.05755395683453238,0.052478134110787174,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1147.jpg,pituitary,pituitary,0.9971336126327515,0.07450980392156863,0.08904109589041095,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1157.jpg,pituitary,pituitary,0.9992923736572266,0.24142661179698216,0.21001390820584145,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1158.jpg,pituitary,pituitary,0.9993472695350647,0.07351351351351351,0.08624229979466119,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1159.jpg,pituitary,pituitary,0.9996521472930908,0.042105263157894736,0.06213364595545135,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1160.jpg,pituitary,pituitary,0.9998152852058411,0.07356608478802992,0.06204906204906205,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1189.jpg,pituitary,pituitary,0.9993281364440918,0.13051823416506717,0.18219461697722567,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1190.jpg,pituitary,glioma,0.6468940377235413,0.020301244269810084,0.0,Routine,Needs Review
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1191.jpg,pituitary,pituitary,0.9988083839416504,0.43116490166414523,0.3405238828967643,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1192.jpg,pituitary,pituitary,0.9999645948410034,0.08144796380090498,0.0745697896749522,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1193.jpg,pituitary,pituitary,0.9990102052688599,0.13065976714100905,0.12810457516339868,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1214.jpg,pituitary,pituitary,0.9999924898147583,0.0,0.06752411575562701,Needs Review,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1215.jpg,pituitary,notumor,0.9785150289535522,,,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1216.jpg,pituitary,notumor,0.5422750115394592,,,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1217.jpg,pituitary,pituitary,0.9999995231628418,0.09251101321585903,0.2837573385518591,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1218.jpg,pituitary,pituitary,0.9990629553794861,0.039619651347068144,0.007380073800738007,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1230.jpg,pituitary,pituitary,0.9951710104942322,0.002881844380403458,0.090311986863711,Needs Review,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1231.jpg,pituitary,pituitary,0.9754651188850403,0.0,0.0,Needs Review,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1232.jpg,pituitary,pituitary,0.9489089250564575,0.014577259475218658,0.05474452554744526,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1251.jpg,pituitary,pituitary,0.9999867677688599,0.08829568788501027,0.07439824945295405,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1252.jpg,pituitary,pituitary,0.9999973773956299,0.24625623960066556,0.23688969258589512,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1253.jpg,pituitary,pituitary,0.9999994039535522,0.09457092819614711,0.10845588235294118,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1254.jpg,pituitary,pituitary,0.9998958110809326,0.16129032258064516,0.17733990147783252,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1255.jpg,pituitary,pituitary,0.9999130964279175,0.1201923076923077,0.10509554140127389,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1261.jpg,pituitary,pituitary,0.9998372793197632,0.26394052044609667,0.22287968441814596,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1262.jpg,pituitary,pituitary,0.9963656663894653,0.1092814371257485,0.040584415584415584,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1263.jpg,pituitary,pituitary,0.9998372793197632,0.2257001647446458,0.2026578073089701,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1264.jpg,pituitary,pituitary,0.9955824017524719,0.25757575757575757,0.2332695984703633,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1265.jpg,pituitary,pituitary,0.9999750852584839,0.17452830188679244,0.15738498789346247,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1276.jpg,pituitary,pituitary,0.9954668283462524,0.056666666666666664,0.052443384982121574,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1277.jpg,pituitary,pituitary,0.9901803731918335,0.05405405405405406,0.056504599211563734,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1278.jpg,pituitary,pituitary,0.9969877600669861,0.02954048140043764,0.03716608594657375,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1295.jpg,pituitary,glioma,0.9719198346138,0.14012738853503184,0.0,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1296.jpg,pituitary,glioma,0.6254376173019409,0.0,0.0,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1297.jpg,pituitary,glioma,0.9136098027229309,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1298.jpg,pituitary,glioma,0.9820427298545837,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1299.jpg,pituitary,glioma,0.5103083252906799,0.4578313253012048,0.45481927710843373,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1300.jpg,pituitary,pituitary,0.9342002272605896,0.06345733041575492,0.09534883720930233,Routine,Needs Review
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1360.jpg,pituitary,notumor,0.5273308157920837,,,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1361.jpg,pituitary,pituitary,0.9999738931655884,0.07181719260065289,0.06526806526806526,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1362.jpg,pituitary,pituitary,0.9999006986618042,0.03276955602536998,0.00591016548463357,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1363.jpg,pituitary,pituitary,0.9992978572845459,0.044897959183673466,0.04783599088838269,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1364.jpg,pituitary,pituitary,0.9998584985733032,0.052096569250317665,0.036036036036036036,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1365.jpg,pituitary,pituitary,0.9997245669364929,0.024600246002460024,0.003931847968545216,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1366.jpg,pituitary,pituitary,0.9989687204360962,0.0,0.0,Needs Review,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1367.jpg,pituitary,pituitary,0.9993287324905396,0.027308192457737322,0.010115606936416185,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1368.jpg,pituitary,pituitary,0.9871007204055786,0.0,0.0,Needs Review,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1383.jpg,pituitary,pituitary,0.9995421171188354,0.2572347266881029,0.17333333333333334,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1384.jpg,pituitary,pituitary,0.9999265670776367,0.39215686274509803,0.39955357142857145,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1385.jpg,pituitary,pituitary,0.9995536208152771,0.3884297520661157,0.4,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1483.jpg,pituitary,glioma,0.5375703573226929,0.0,0.0,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1484.jpg,pituitary,pituitary,0.9922762513160706,0.008849557522123894,0.48169014084507045,Needs Review,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1485.jpg,pituitary,pituitary,0.9783762693405151,0.0823045267489712,0.08383233532934131,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/1486.jpg,pituitary,pituitary,0.9804760813713074,0.02466367713004484,0.030120481927710843,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/2/807.jpg,glioma,pituitary,0.749086320400238,0.017985611510791366,0.0,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/2/808.jpg,glioma,glioma,0.6285971403121948,0.0,0.0,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/2/834.jpg,glioma,glioma,0.5116784572601318,0.16,0.045202952029520294,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/2/835.jpg,glioma,glioma,0.9680421352386475,0.19142857142857142,0.09469964664310954,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/2/836.jpg,glioma,glioma,0.9969202280044556,0.40040650406504064,0.43051359516616317,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/2/857.jpg,glioma,glioma,0.835759699344635,0.11404087013843112,0.14956855225311602,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/2/858.jpg,glioma,glioma,0.9531428217887878,0.0,0.011756569847856155,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/2/881.jpg,glioma,glioma,0.9895527362823486,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/2/882.jpg,glioma,glioma,0.8735234141349792,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/2/912.jpg,glioma,glioma,0.845777153968811,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/2/913.jpg,glioma,glioma,0.8776743412017822,0.0,0.19759825327510916,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/2/914.jpg,glioma,glioma,0.9999006986618042,0.4244604316546763,0.452,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/2/915.jpg,glioma,glioma,0.9937228560447693,0.23674911660777384,0.1451516954193932,High Priority,High Priority
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/2/916.jpg,glioma,glioma,0.9985756874084473,0.10785824345146379,0.1350253807106599,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/2/917.jpg,glioma,glioma,0.9975839853286743,0.1946795646916566,0.07998037291462218,Routine,High Priority
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/939.jpg,pituitary,pituitary,0.9710228443145752,0.0,0.009523809523809525,Needs Review,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/940.jpg,pituitary,pituitary,0.9988287091255188,0.23363095238095238,0.2098360655737705,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/941.jpg,pituitary,pituitary,0.9998663663864136,0.13793103448275862,0.1971223021582734,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/942.jpg,pituitary,pituitary,0.9999693632125854,0.28353658536585363,0.24835526315789475,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/943.jpg,pituitary,pituitary,0.9956678152084351,0.05052631578947368,0.05197505197505198,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/944.jpg,pituitary,pituitary,0.9997673630714417,0.27882037533512066,0.28874172185430463,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/945.jpg,pituitary,pituitary,0.9837148785591125,0.17965023847376788,0.13629160063391443,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/962.jpg,pituitary,pituitary,0.9999804496765137,0.1262002743484225,0.010471204188481676,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/963.jpg,pituitary,pituitary,0.9998877048492432,0.2857142857142857,0.24878048780487805,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/964.jpg,pituitary,pituitary,0.9992067217826843,0.014953271028037384,0.011583011583011582,Needs Review,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/965.jpg,pituitary,pituitary,0.9939127564430237,0.0,0.0,Needs Review,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/976.jpg,pituitary,notumor,0.43466028571128845,,,Needs Review,Needs Review
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/977.jpg,pituitary,glioma,0.9465674757957458,0.0,0.0,Needs Review,High Priority
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/978.jpg,pituitary,pituitary,0.9996944665908813,0.24083769633507854,0.13910761154855644,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/979.jpg,pituitary,pituitary,0.9986171722412109,0.32535211267605635,0.3277545327754533,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/998.jpg,pituitary,pituitary,0.9969629645347595,0.14805194805194805,0.15168539325842698,Routine,Routine
+braintumormri_figshare/brainTumorDataPublic_767-1532_jpeg/images/3/999.jpg,pituitary,pituitary,0.9993570446968079,0.04021937842778794,0.038922155688622756,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1002.jpg,notumor,notumor,0.9960461258888245,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1018.jpg,notumor,notumor,0.999846339225769,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1028.jpg,notumor,notumor,0.9966245889663696,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1033.jpg,notumor,notumor,0.9992509484291077,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1040.jpg,notumor,notumor,0.9997417330741882,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1061.jpg,notumor,notumor,0.9861452579498291,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1064.jpg,notumor,notumor,0.9982140064239502,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1067.jpg,notumor,notumor,0.9997785687446594,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_107.jpg,notumor,notumor,0.9999312162399292,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1075.jpg,notumor,notumor,0.9999943971633911,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1082.jpg,notumor,notumor,0.9988541603088379,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1083.jpg,notumor,notumor,0.996837854385376,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1096.jpg,notumor,notumor,0.9983881711959839,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1112.jpg,notumor,notumor,0.9999418258666992,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1113.jpg,notumor,notumor,0.9997550845146179,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_112.jpg,notumor,notumor,0.9999922513961792,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1120.jpg,notumor,notumor,0.9999237060546875,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1127.jpg,notumor,notumor,0.9997267127037048,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1130.jpg,notumor,notumor,0.9999428987503052,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1133.jpg,notumor,notumor,0.9993696808815002,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1137.jpg,notumor,notumor,0.999992847442627,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1139.jpg,notumor,notumor,0.9908204674720764,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1142.jpg,notumor,notumor,0.9992538094520569,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1147.jpg,notumor,notumor,0.9987249970436096,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1159.jpg,notumor,notumor,0.9997636675834656,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1160.jpg,notumor,notumor,0.9997943043708801,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_117.jpg,notumor,notumor,0.999879002571106,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1170.jpg,notumor,notumor,0.9998733997344971,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1184.jpg,notumor,notumor,0.9999107122421265,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1190.jpg,notumor,notumor,0.9995686411857605,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1201.jpg,notumor,notumor,0.9148485064506531,,,Routine,Needs Review
+braintumormri_kaggle/Training/notumor/Tr-no_1208.jpg,notumor,notumor,0.9998160004615784,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1216.jpg,notumor,notumor,0.9992345571517944,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1220.jpg,notumor,notumor,0.9999760389328003,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1223.jpg,notumor,notumor,0.9996228218078613,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1226.jpg,notumor,notumor,0.9999324083328247,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1239.jpg,notumor,notumor,0.9998427629470825,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1244.jpg,notumor,notumor,0.9998180270195007,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1254.jpg,notumor,notumor,0.9999507665634155,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1266.jpg,notumor,notumor,0.999767005443573,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1271.jpg,notumor,notumor,0.9896761775016785,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1272.jpg,notumor,notumor,0.9954114556312561,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1277.jpg,notumor,notumor,0.9977972507476807,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1278.jpg,notumor,notumor,0.9998865127563477,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1281.jpg,notumor,notumor,0.9997541308403015,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1287.jpg,notumor,notumor,0.9996483325958252,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1296.jpg,notumor,notumor,0.9996287822723389,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1304.jpg,notumor,notumor,0.999984622001648,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1306.jpg,notumor,notumor,0.9999406337738037,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1308.jpg,notumor,notumor,0.9989294409751892,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1310.jpg,notumor,notumor,0.9984762072563171,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1312.jpg,notumor,notumor,0.9989400506019592,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1317.jpg,notumor,notumor,0.9997549653053284,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1318.jpg,notumor,notumor,0.9324266314506531,,,Routine,Needs Review
+braintumormri_kaggle/Training/notumor/Tr-no_1324.jpg,notumor,notumor,0.9981812238693237,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1325.jpg,notumor,notumor,0.9999744892120361,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1330.jpg,notumor,notumor,0.9965687990188599,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_134.jpg,notumor,notumor,0.9998250603675842,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1351.jpg,notumor,notumor,0.5348106622695923,,,Needs Review,Needs Review
+braintumormri_kaggle/Training/notumor/Tr-no_1357.jpg,notumor,notumor,0.9998732805252075,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1358.jpg,notumor,notumor,0.9988536834716797,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1364.jpg,notumor,notumor,0.9996091723442078,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1374.jpg,notumor,notumor,0.9940521121025085,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1375.jpg,notumor,notumor,0.9998179078102112,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_138.jpg,notumor,notumor,0.9999476671218872,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1384.jpg,notumor,notumor,0.9962812066078186,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1390.jpg,notumor,notumor,0.999930739402771,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_1399.jpg,notumor,notumor,0.9999488592147827,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_162.jpg,notumor,notumor,0.9999885559082031,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_163.jpg,notumor,notumor,0.9990973472595215,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_170.jpg,notumor,notumor,0.9998425245285034,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_178.jpg,notumor,notumor,0.9998693466186523,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_185.jpg,notumor,notumor,0.9999904632568359,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_190.jpg,notumor,notumor,0.9999732971191406,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_193.jpg,notumor,notumor,0.9989129304885864,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_194.jpg,notumor,notumor,0.9928188920021057,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_196.jpg,notumor,notumor,0.9998095631599426,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_200.jpg,notumor,notumor,0.9999319314956665,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_204.jpg,notumor,notumor,0.999850869178772,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_215.jpg,notumor,notumor,0.9999731779098511,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_22.jpg,notumor,notumor,0.9989660978317261,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_221.jpg,notumor,notumor,0.9998928308486938,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_229.jpg,notumor,notumor,0.9997422099113464,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_233.jpg,notumor,notumor,0.9824988842010498,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_242.jpg,notumor,notumor,0.700677752494812,,,Routine,Needs Review
+braintumormri_kaggle/Training/notumor/Tr-no_243.jpg,notumor,notumor,0.9999314546585083,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_246.jpg,notumor,notumor,0.9993093013763428,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_258.jpg,notumor,pituitary,0.9148252606391907,0.0,0.0,Needs Review,Needs Review
+braintumormri_kaggle/Training/notumor/Tr-no_262.jpg,notumor,notumor,0.9982463121414185,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_263.jpg,notumor,notumor,0.9974095225334167,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_268.jpg,notumor,notumor,0.9993738532066345,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_277.jpg,notumor,notumor,0.9998992681503296,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_279.jpg,notumor,notumor,0.981105387210846,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_286.jpg,notumor,notumor,0.9998273849487305,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_298.jpg,notumor,notumor,0.9986768364906311,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_3.jpg,notumor,notumor,0.9996089339256287,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_301.jpg,notumor,notumor,0.9999579191207886,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_304.jpg,notumor,notumor,0.9999971389770508,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_311.jpg,notumor,notumor,0.9999513626098633,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_318.jpg,notumor,notumor,0.9997325539588928,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_327.jpg,notumor,notumor,0.9975224137306213,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_340.jpg,notumor,notumor,0.9964423775672913,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_361.jpg,notumor,notumor,0.9992971420288086,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_363.jpg,notumor,notumor,0.9996674060821533,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_37.jpg,notumor,notumor,0.999985933303833,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_378.jpg,notumor,notumor,0.9971488118171692,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_381.jpg,notumor,notumor,0.9999338388442993,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_385.jpg,notumor,notumor,0.9989063739776611,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_406.jpg,notumor,notumor,0.9999223947525024,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_417.jpg,notumor,notumor,0.9995218515396118,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_427.jpg,notumor,notumor,0.9997640252113342,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_431.jpg,notumor,notumor,0.9957129955291748,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_437.jpg,notumor,notumor,0.9993287324905396,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_444.jpg,notumor,notumor,0.9991258978843689,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_445.jpg,notumor,notumor,0.9995508790016174,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_456.jpg,notumor,notumor,0.994741678237915,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_464.jpg,notumor,notumor,0.9996575117111206,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_47.jpg,notumor,notumor,0.998816967010498,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_473.jpg,notumor,notumor,0.9990721940994263,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_487.jpg,notumor,notumor,0.9995424747467041,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_498.jpg,notumor,glioma,0.7306980490684509,0.07865168539325842,0.0,Routine,Needs Review
+braintumormri_kaggle/Training/notumor/Tr-no_50.jpg,notumor,notumor,0.9999891519546509,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_500.jpg,notumor,notumor,0.999739944934845,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_501.jpg,notumor,notumor,0.9990131855010986,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_502.jpg,notumor,notumor,0.9994974136352539,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_514.jpg,notumor,notumor,0.9998477697372437,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_523.jpg,notumor,notumor,0.9999426603317261,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_531.jpg,notumor,notumor,0.9996765851974487,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_54.jpg,notumor,notumor,0.9998575448989868,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_559.jpg,notumor,notumor,0.9997579455375671,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_560.jpg,notumor,notumor,0.9965044260025024,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_563.jpg,notumor,notumor,0.9938203692436218,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_580.jpg,notumor,notumor,0.9973256587982178,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_601.jpg,notumor,notumor,0.9973251819610596,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_607.jpg,notumor,notumor,0.9999666213989258,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_613.jpg,notumor,notumor,0.9999493360519409,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_620.jpg,notumor,notumor,0.9999865293502808,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_625.jpg,notumor,notumor,0.9998914003372192,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_632.jpg,notumor,notumor,0.9998334646224976,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_633.jpg,notumor,notumor,0.9999744892120361,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_634.jpg,notumor,notumor,0.9884203672409058,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_635.jpg,notumor,notumor,0.9998949766159058,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_647.jpg,notumor,notumor,0.9995741248130798,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_648.jpg,notumor,notumor,0.9999861717224121,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_652.jpg,notumor,notumor,0.998637855052948,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_667.jpg,notumor,notumor,0.9986703395843506,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_671.jpg,notumor,notumor,0.9994402527809143,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_679.jpg,notumor,notumor,0.9996610879898071,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_681.jpg,notumor,notumor,0.9993299245834351,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_686.jpg,notumor,notumor,0.9192400574684143,,,Routine,Needs Review
+braintumormri_kaggle/Training/notumor/Tr-no_687.jpg,notumor,notumor,0.999976396560669,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_70.jpg,notumor,notumor,0.9998993873596191,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_705.jpg,notumor,notumor,0.9908305406570435,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_707.jpg,notumor,notumor,0.9998568296432495,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_718.jpg,notumor,notumor,0.9995366334915161,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_735.jpg,notumor,notumor,0.9998588562011719,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_736.jpg,notumor,notumor,0.9999147653579712,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_74.jpg,notumor,notumor,0.9999346733093262,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_741.jpg,notumor,notumor,0.9994663596153259,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_742.jpg,notumor,notumor,0.9997798800468445,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_752.jpg,notumor,notumor,0.999992847442627,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_756.jpg,notumor,notumor,0.9996311664581299,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_762.jpg,notumor,notumor,0.9549473524093628,,,Routine,Needs Review
+braintumormri_kaggle/Training/notumor/Tr-no_782.jpg,notumor,notumor,0.9991432428359985,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_789.jpg,notumor,notumor,0.9996563196182251,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_79.jpg,notumor,notumor,0.9999558925628662,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_791.jpg,notumor,notumor,0.9997751116752625,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_792.jpg,notumor,notumor,0.9887303709983826,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_799.jpg,notumor,notumor,0.9985454082489014,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_800.jpg,notumor,notumor,0.999963641166687,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_801.jpg,notumor,notumor,0.9988522529602051,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_805.jpg,notumor,notumor,0.9999483823776245,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_834.jpg,notumor,notumor,0.9999879598617554,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_835.jpg,notumor,notumor,0.9998124241828918,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_841.jpg,notumor,notumor,0.9998393058776855,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_847.jpg,notumor,notumor,0.9999208450317383,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_853.jpg,notumor,notumor,0.9989857077598572,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_855.jpg,notumor,notumor,0.9997876286506653,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_859.jpg,notumor,notumor,0.9999427795410156,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_86.jpg,notumor,notumor,0.9994485974311829,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_873.jpg,notumor,notumor,0.9999914169311523,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_876.jpg,notumor,notumor,0.9999475479125977,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_894.jpg,notumor,notumor,0.9997259974479675,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_897.jpg,notumor,notumor,0.999901533126831,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_901.jpg,notumor,notumor,0.9999970197677612,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_904.jpg,notumor,notumor,0.9999494552612305,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_905.jpg,notumor,notumor,0.9998569488525391,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_921.jpg,notumor,notumor,0.9999709129333496,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_927.jpg,notumor,notumor,0.9990811347961426,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_929.jpg,notumor,notumor,0.9993376135826111,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_940.jpg,notumor,notumor,0.9987447261810303,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_944.jpg,notumor,notumor,0.9996916055679321,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_949.jpg,notumor,notumor,0.9997161030769348,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_953.jpg,notumor,notumor,0.9999725818634033,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_955.jpg,notumor,notumor,0.9999383687973022,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_958.jpg,notumor,notumor,0.9999908208847046,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_970.jpg,notumor,notumor,0.9895099401473999,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_972.jpg,notumor,notumor,0.9908357858657837,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_976.jpg,notumor,notumor,0.9996901750564575,,,Routine,Routine
+braintumormri_kaggle/Training/notumor/Tr-no_980.jpg,notumor,notumor,0.9999691247940063,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_120.jpg,notumor,notumor,0.9998326301574707,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_164.jpg,notumor,notumor,0.9989748001098633,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_172.jpg,notumor,notumor,0.9999736547470093,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_182.jpg,notumor,notumor,0.9828096032142639,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_19.jpg,notumor,notumor,0.9898849725723267,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_199.jpg,notumor,notumor,0.9994882345199585,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_216.jpg,notumor,notumor,0.9993388056755066,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_221.jpg,notumor,notumor,0.9999030828475952,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_228.jpg,notumor,notumor,0.9994421601295471,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_23.jpg,notumor,notumor,0.9950280785560608,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_242.jpg,notumor,notumor,0.9977026581764221,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_250.jpg,notumor,notumor,0.999858021736145,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_265.jpg,notumor,notumor,0.9412121772766113,,,Routine,Needs Review
+braintumormri_kaggle/Testing/notumor/Te-no_266.jpg,notumor,notumor,0.9999918937683105,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_277.jpg,notumor,notumor,0.9998676776885986,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_284.jpg,notumor,notumor,0.9997683167457581,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_286.jpg,notumor,notumor,0.9999746084213257,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_298.jpg,notumor,notumor,0.999923825263977,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_302.jpg,notumor,notumor,0.9999552965164185,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_309.jpg,notumor,notumor,0.9999938011169434,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_31.jpg,notumor,notumor,0.9990696310997009,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_319.jpg,notumor,notumor,0.9999724626541138,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_322.jpg,notumor,notumor,0.9998229146003723,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_324.jpg,notumor,notumor,0.9996108412742615,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_332.jpg,notumor,notumor,0.999963641166687,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_346.jpg,notumor,notumor,0.9999781847000122,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_349.jpg,notumor,notumor,0.9994623064994812,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_35.jpg,notumor,notumor,0.9997832179069519,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_356.jpg,notumor,notumor,0.9999754428863525,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_37.jpg,notumor,notumor,0.9999738931655884,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_370.jpg,notumor,notumor,0.9996080994606018,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_375.jpg,notumor,notumor,0.9999977350234985,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_383.jpg,notumor,notumor,0.9997633099555969,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_399.jpg,notumor,notumor,0.9999525547027588,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_400.jpg,notumor,notumor,0.9998155236244202,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_41.jpg,notumor,notumor,0.999923586845398,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_54.jpg,notumor,notumor,0.9999369382858276,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_61.jpg,notumor,notumor,0.9999701976776123,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_65.jpg,notumor,notumor,0.999993085861206,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_66.jpg,notumor,notumor,0.9997407793998718,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_67.jpg,notumor,notumor,0.999991774559021,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_73.jpg,notumor,notumor,0.9999722242355347,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_8.jpg,notumor,notumor,0.998579740524292,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_9.jpg,notumor,notumor,0.9998797178268433,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_95.jpg,notumor,notumor,0.9994914531707764,,,Routine,Routine
+braintumormri_kaggle/Testing/notumor/Te-no_96.jpg,notumor,notumor,0.9994776844978333,,,Routine,Routine
