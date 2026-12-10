@@ -1,7 +1,7 @@
 """Train U-Net on Figshare + Kaggle Brain MRI Dataset for Tumor Segmentation.
 
 Usage:
-    python train_unet.py --epochs 10 --batch-size 16 --lr 5e-4
+    python train_unet.py --epochs 5 --batch-size 32 --lr 3e-4
 """
 
 import argparse
