@@ -1,0 +1,4 @@
+review_budget,confidence_only_caught,best_combined_caught,best_combined_iou_cut,combined_beats_confidence
+0.1,0.657,0.657,0.0,False
+0.15,0.8,0.8,0.0,False
+0.2,0.857,0.857,0.0,False
